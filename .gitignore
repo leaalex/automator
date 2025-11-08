@@ -1,0 +1,32 @@
+# Временные файлы Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# Временные файлы
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+
+# Резервные копии
+backup/
+tmp/
+*.backup
+
+# Логи
+*.log
+*.log.*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
